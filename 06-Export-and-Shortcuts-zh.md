@@ -35,6 +35,7 @@
 | 快捷键 | 功能说明 |
 | :--- | :--- |
 | **`Ctrl+K`** | **打开命令搜索**（搜索并执行任意菜单或操作） |
+| **`Ctrl+Shift+I`** | 切换 **AI 助手面板** (`Klyntone AI`) |
 | **`空格`** | 播放 / 暂停 |
 | **`Ctrl+O`** | 打开项目 |
 | **`Ctrl+S`** | 保存项目 |
@@ -54,4 +55,4 @@
 
 ---
 
-[← 上一页：采样编辑器](05-Sample-Editor-zh) · [维基首页](Home-zh) · [返回中文自述文件](https://github.com/dantejvar28/Klyntone/blob/main/docs/i18n/README.zh.md)
+[← 上一页：采样编辑器](05-Sample-Editor-zh) · [维基首页](Home-zh) · [下一页 → AI 助手与 MCP](07-AI-Agent-and-MCP-zh) · [返回中文自述文件](https://github.com/dantejvar28/Klyntone/blob/main/docs/i18n/README.zh.md)

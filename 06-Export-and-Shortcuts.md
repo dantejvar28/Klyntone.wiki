@@ -47,6 +47,7 @@ If your project includes a video track:
 | Shortcut | Action |
 | :--- | :--- |
 | `Ctrl+K` | Open **Command Palette** (`Search commands`) |
+| `Ctrl+Shift+I` | Toggle **AI Agent Panel** |
 | `Ctrl+O` | Open project |
 | `Ctrl+S` | Save project |
 | `Ctrl+Z` | Undo |
@@ -78,4 +79,4 @@ If your project includes a video track:
 
 ---
 
-[← Sample Editor](05-Sample-Editor) · [Wiki Home](Home) · [Back to README](https://github.com/dantejvar28/Klyntone/blob/main/README.md)
+[← Sample Editor](05-Sample-Editor) · [Wiki Home](Home) · [Next: AI Agent & MCP →](07-AI-Agent-and-MCP) · [Back to README](https://github.com/dantejvar28/Klyntone/blob/main/README.md)

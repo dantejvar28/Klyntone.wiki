@@ -12,6 +12,7 @@
 - [04 · Mixer, Effects & Plugins](04-Mixer-Effects-and-Plugins)
 - [05 · Sample Editor](05-Sample-Editor)
 - [06 · Export & Shortcuts](06-Export-and-Shortcuts)
+- [07 · AI Agent & MCP](07-AI-Agent-and-MCP)
 - [Klyntone User Wiki](Home)
 
 **📖 Guide utilisateur (FR)**
@@ -22,6 +23,7 @@
 - [4. Mixeur, effets et plugins](04-Mixer-Effects-and-Plugins-fr)
 - [5. Éditeur d'échantillon](05-Sample-Editor-fr)
 - [6. Exportation et raccourcis](06-Export-and-Shortcuts-fr)
+- [7. Agent IA et MCP](07-AI-Agent-and-MCP-fr)
 - [Bienvenue sur le Wiki de Klyntone](Home-fr)
 
 **📖 Guía de uso (ES)**
@@ -32,6 +34,7 @@
 - [4. Mezclador, efectos y plugins](04-Mixer-Effects-and-Plugins-es)
 - [5. Editor de muestras](05-Sample-Editor-es)
 - [6. Exportación y atajos](06-Export-and-Shortcuts-es)
+- [7. Agente AI y MCP](07-AI-Agent-and-MCP-es)
 - [Bienvenido a la Wiki de Klyntone](Home-es)
 
 **📖 使用指南 (ZH)**
@@ -42,6 +45,7 @@
 - [4. 混音器、效果器与插件](04-Mixer-Effects-and-Plugins-zh)
 - [5. 采样编辑器](05-Sample-Editor-zh)
 - [6. 导出成品与快捷键速查](06-Export-and-Shortcuts-zh)
+- [7. AI 助手与 MCP](07-AI-Agent-and-MCP-zh)
 - [Klyntone 用户指南](Home-zh)
 
 ---
